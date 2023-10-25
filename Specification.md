@@ -35,7 +35,7 @@ Each paper has
 * Date (year only)
 
 ### Software
-Tools, games, and other dedicated software for the keycubes.
+> Tools, games, and other dedicated software for the keycubes.
 
 List of software
 Each software has
