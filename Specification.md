@@ -22,7 +22,7 @@ Each post has
 * Category(ies)
 * Title
 * Body text
-* Image(s) - **optional**
+* Image(s) **(optional)**
 
 ### Research
 > Features of the keycube are informed by practical experiments, in-depth studies, and a body of published research.
@@ -30,13 +30,27 @@ Each post has
 List of published papers.
 Each paper has
 * Title
-* Authors
+* Author(s)
 * Venue (conference or journal name)
 * Date (year only)
 
 ### Software
+Tools, games, and other dedicated software for the keycubes.
+
+List of software
+Each software has
+* Title
+* Description
+* Image **(optional)**
 
 ### Hardware
+> Various flavors of keycube.
+
+List of hardware
+Each hardware has
+* Title
+* Description
+* Image
 
 ## Footer
 Logo k3
