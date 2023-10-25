@@ -1,6 +1,6 @@
 # Website specification
-[keycube.org](http://www.keycube.org)
-[keycube.github.io](http://keycube.github.org)
+[keycube.github.io](http://keycube.github.io)
+
 ## Tree
 * About
 * Blog
