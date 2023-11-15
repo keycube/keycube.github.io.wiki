@@ -49,6 +49,9 @@ rgb : R-241 G-210 B-72
 ## PNG
 
 ### BLACK WITH CUBE COLORED
+`<html>
+<p style="color: red;">Salut</p>
+</html>`
 
 ![b_bluelogo](https://github.com/keycube/keycube.github.io/assets/95278955/e2181c62-33ae-4ef3-b90f-790abc14ed27)
 ![b_greenlogo](https://github.com/keycube/keycube.github.io/assets/95278955/20b57c28-7f13-4927-8ace-1b54cd2cc964)
