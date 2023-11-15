@@ -49,10 +49,6 @@ rgb : R-241 G-210 B-72
 
 # Logo
 
-## AI
-
-
-
 ## PNG
 
 ### BLACK WITH CUBE COLORED
