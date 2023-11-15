@@ -62,5 +62,4 @@ Each hardware has
 * Hyperlink
 
 ## Footer
-Logo k3
-Links to GitHub, Discord
+Logo k3, hyperlinks to GitHub and Discord
