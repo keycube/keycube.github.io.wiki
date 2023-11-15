@@ -13,11 +13,11 @@
 
 > A keycube facilitates and encourages the user to move around while typing, whether it's for text input in spatial computing environments, to maintain an active lifestyle, or simply to relish the joy of typing in various settings.
 
-List of contributors.
+List of contributors alphabetically ordered by name.
 Each contributor has
 * Name
-* Hyperlink (e.g., personal website)
-* Image
+* Hyperlink (e.g., personal website) - _OPTIONAL_
+* Image (custom or default image)
 
 ### Blog
 One post featured.
@@ -28,7 +28,7 @@ Each post has
 * Category(ies)
 * Title
 * Body text
-* Image(s) **(optional)**
+* Image(s) - _OPTIONAL_
 
 ### Research
 > Features of the keycube are informed by practical experiments, in-depth studies, and a body of published research.
@@ -48,7 +48,7 @@ List of software
 Each software has
 * Title
 * Description
-* Image **(optional)**
+* Image - _OPTIONAL_
 * Hyperlink
 
 ### Hardware
