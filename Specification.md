@@ -19,8 +19,6 @@ Each contributor has
 * Hyperlink (e.g., personal website) - _OPTIONAL_
 * Image (custom or default image)  
 
-Note for dev : Add contributors in contributors.yml
-
 ### Blog
 One post featured.
 List of posts in reverse chronological order.
@@ -32,7 +30,6 @@ Each post has
 * Body text
 * Image - _OPTIONAL_  
 
-Note for dev : to add a new article, create a .markown file in _posts folder, named AAAA-MM-DD-title-of-the-article. Content of the article is editable in markdown. Titles inside an article have to be h3 or h4 to fit the style. Rules of markdown apply otherwise. 
 
 ### Research
 > Features of the keycube are informed by practical experiments, in-depth studies, and a body of published research.
@@ -45,8 +42,6 @@ Each paper has
 * Date (year only)
 * Hyperlink  
 
-Note for dev : Add papers in research.yml
-
 ### Software
 > Tools, games, and other dedicated software for the keycubes.
 
@@ -58,7 +53,6 @@ Each software has
 * Image - _OPTIONAL_
 * Hyperlink  
 
-Note for dev : Add hardware items in hardware.yml
 
 ### Hardware
 > Various flavors of keycube.
@@ -70,8 +64,7 @@ Each hardware has
 * Key features (150 characters max)
 * Image
 * Hyperlink  
-
-Note for dev : Add software items in software.yml
+t
 
 ## Footer
 Logo k3, hyperlinks to GitHub and Discord
