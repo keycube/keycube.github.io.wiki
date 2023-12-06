@@ -91,8 +91,8 @@ To add a new contributors to the "About" page, follow these steps :
 
 ```yaml
 - title: Software Project Title
-  description: Project Description
-  key-features: Key Features
+  description: Project Description (350 characters max)
+  key-features: Key Features (150 characters max)
   link: 'link to the GitHub repository'
   image: 'link to an image corresponding to the project'
 ```
@@ -105,8 +105,8 @@ In this file, you'll find a list of hardware projects. To add a new project, use
 
 ```yaml
 - title: Hardware Project Title
-  description: Project Description
-  key-features: Key Features
+  description: Project Description (350 characters max)
+  key-features: Key Features (150 characters max)
   git-link: 'link to the GitHub repository'
   image: 'link to an image corresponding to the project'
 ```
