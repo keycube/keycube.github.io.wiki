@@ -1,71 +1,102 @@
-# How to modify ?
+# KeyCube Website
 
-1. Be sure you have jekyll installed. If is not the case you can follow this tutorial : [https://jekyllrb.com/docs/](https://jekyllrb.com/docs/)
+## How to Modify?
 
-2. Clone this repo
+1. Ensure Jekyll is installed. If not, follow this [tutorial](https://jekyllrb.com/docs/).
 
-3. Be sure you have the rights to modify the repo
+2. Clone this repository.
 
-4. Follow the following instructions
+3. Ensure you have the necessary rights to modify the repository.
 
-# ALL PAGES
+4. Follow the instructions below.
 
-Toutes les pages du site on été automatisé. Ainsi, vous pouvez ajouter des éléments ou des informations de manières simples et efficace, sans avoir à mettre le nez dans le code, en suivant les informations suivantes. 
+# All Pages
 
-## ABOUT
-Pour cette page, vous pouvez ajouter des contributors super facilement. Pour faire ça, il vous suffit de vous rentre dans le dossier "_data" et dans contributors.yml.
+All pages on the site have been automated. Easily add elements or information without diving into the code by following the information below.
 
-Dans ce fichier vous allez trouver tous les contributors déjà présents sur le site sous forme de liste. Pour ajouter de nouveau contributor, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
+## About Page
 
-`- pseudo: Pseudo du nouveau contributor`
+To add a new contributors to the "About" page, follow these steps :
 
-  `image: 'lien vers l'image du contributor'`
+1. Navigate to the `_data` folder.
+2. Open `contributors.yml`
+3. Create a new item using the following format
 
-  `url: lien vers l'url que l'utilisateur souhaite fournir`
+```yaml
+- pseudo: New Contributor Pseudo
+  image: 'link to contributor image (optional)'
+  url: 'link provided by the contributor'
+```
 
-l'image n'est pas obligatoire et elle peut être un lien interne ou externe au projet. Si celle-ci est interne, pour garder une cohérence, veuiller la ranger dans le dossier asset>img>contributors>pseudo-du-contributor.jpg
+If the image is internal, maintain consistency by placing it in the "assets/img/contributors" folder with the filename "pseudo.jpg".
 
+## Blog Page
 
-## BLOG
+To add a new article to the blog, follow these steps :
 
-## RESEARCH
-Pour cette page, vous pouvez ajouter des research super facilement. Pour faire ça, il vous suffit de vous rentre dans le dossier "_data" et dans research.yml.
+1. Navigate to the `_posts` folder
+2. Create a new `markdown` file using the following template
 
-Dans ce fichier vous allez trouver toutes research déjà présentes sur le site sous forme de liste. Pour ajouter de nouvelles research, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
+   **File Name:** `YYYY-MM-DD-postname.markdown`
 
-`- date: date de publication de la research`
+```yaml
+---
+layout: post  # Never change this layout; it defines the visual style of the post
+title: "Title of the post"
+date: YYYY-MM-DD HH:MM:SS +0200
+author: Author(s)' names
+categories:  # For now, only 4 categories have been created, but you can add as many as you want
+  - Games
+  - Tools
+  - Divers
+  - Others
+image: "link to the image for the post"
+resume: "Some sentence to summarize the post"  # This part will be shown on the blog page before clicking on the post
+featuredPost: true  # Set to true if you want to highlight this post as a featured post
+---
+```
 
-  `title: title de la research`
+## Research Page
 
-  `authors: auteur de la research`
+To add a new contributors to the "About" page, follow these steps :
 
-  `venue-journal: "venue de la research"`
+1. Navigate to the `_data` folder
+2. Open `research.yml`
+3. Create a new item using the following format
 
-  `url: lien vers la possibilité de lire la research`
+```yaml
+- date: Publication Date
+  title: Research Title
+  authors: Research Authors
+  venue-journal: "Research Venue or Journal"
+  url: 'link to read the research'
+```
 
-## HARDWARE
-Pour cette page, vous pouvez ajouter des contributors super facilement. Pour faire ça, il vous suffit de vous rentre dans le dossier "_data" et dans contributors.yml.
+## Software Page
 
-Dans ce fichier vous allez trouver tous les contributors déjà présents sur le site sous forme de liste. Pour ajouter de nouveau contributor, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
+1. Navigate to the `_data` folder
+2. Open `software.yml`
+3. Create a new item using the following format
 
-`- title : baby Keycube`
+```yaml
+- title: Software Project Title
+  description: Project Description
+  key-features: Key Features
+  link: 'link to the GitHub repository'
+  image: 'link to an image corresponding to the project'
+```
 
-  `description : `
+## Hardware Page
 
-  `key-features : `
+To add hardware projects, navigate to the "_data" folder and open "hardware.yml".
 
-  `git-link : link vers le github`
+In this file, you'll find a list of hardware projects. To add a new project, use the following format:
 
-  `image : "lien vers une image correspondant au projet"`
+```yaml
+- title: Hardware Project Title
+  description: Project Description
+  key-features: Key Features
+  git-link: 'link to the GitHub repository'
+  image: 'link to an image corresponding to the project'
+```
 
-## SOFTWARE
-
-`- title : `
-
-  `description :`
-
-  `key-features : `
-
-  `link : link vers le github`
-
-  `image : "lien vers une image correspondant au projet"`
