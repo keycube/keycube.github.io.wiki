@@ -28,7 +28,7 @@ Each post has
 * Category(ies)
 * Title
 * Body text
-* Image - _OPTIONAL_  
+* Image  
 
 
 ### Research
@@ -48,9 +48,9 @@ Each paper has
 List of software
 Each software has
 * Title
-* Description (350 characters max)
-* Key features (150 characters max)
-* Image - _OPTIONAL_
+* Description
+* Key features
+* Image 
 * Hyperlink  
 
 
@@ -60,8 +60,8 @@ Each software has
 List of hardware
 Each hardware has
 * Title
-* Description (350 characters max)
-* Key features (150 characters max)
+* Description
+* Key features 
 * Image
 * Hyperlink  
 
