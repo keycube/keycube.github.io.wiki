@@ -17,7 +17,9 @@ List of contributors alphabetically ordered by name.
 Each contributor has
 * Name
 * Hyperlink (e.g., personal website) - _OPTIONAL_
-* Image (custom or default image)
+* Image (custom or default image)  
+
+Note for dev : Add contributors in contributors.yml
 
 ### Blog
 One post featured.
@@ -28,7 +30,9 @@ Each post has
 * Category(ies)
 * Title
 * Body text
-* Image(s) - _OPTIONAL_
+* Image - _OPTIONAL_  
+
+Note for dev : to add a new article, create a .markown file in _posts folder, named AAAA-MM-DD-title-of-the-article
 
 ### Research
 > Features of the keycube are informed by practical experiments, in-depth studies, and a body of published research.
@@ -39,7 +43,9 @@ Each paper has
 * Author(s)
 * Venue (conference or journal name)
 * Date (year only)
-* Hyperlink
+* Hyperlink  
+
+Note for dev : Add papers in research.yml
 
 ### Software
 > Tools, games, and other dedicated software for the keycubes.
@@ -47,9 +53,12 @@ Each paper has
 List of software
 Each software has
 * Title
-* Description
+* Description (350 characters max)
+* Key features (150 characters max)
 * Image - _OPTIONAL_
-* Hyperlink
+* Hyperlink  
+
+Note for dev : Add hardware items in hardware.yml
 
 ### Hardware
 > Various flavors of keycube.
@@ -57,9 +66,12 @@ Each software has
 List of hardware
 Each hardware has
 * Title
-* Description
+* Description (350 characters max)
+* Key features (150 characters max)
 * Image
-* Hyperlink
+* Hyperlink  
+
+Note for dev : Add software items in software.yml
 
 ## Footer
 Logo k3, hyperlinks to GitHub and Discord
