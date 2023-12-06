@@ -17,11 +17,11 @@ Pour cette page, vous pouvez ajouter des contributors super facilement. Pour fai
 
 Dans ce fichier vous allez trouver tous les contributors déjà présents sur le site sous forme de liste. Pour ajouter de nouveau contributor, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
 
-- pseudo: Pseudo du nouveau contributor
+`- pseudo: Pseudo du nouveau contributor`
 
-  image: 'lien vers l'image du contributor'
+  `image: 'lien vers l'image du contributor'`
 
-  url: lien vers l'url que l'utilisateur souhaite fournir
+  `url: lien vers l'url que l'utilisateur souhaite fournir`
 
 l'image n'est pas obligatoire et elle peut être un lien interne ou externe au projet. Si celle-ci est interne, pour garder une cohérence, veuiller la ranger dans le dossier asset>img>contributors>pseudo-du-contributor.jpg
 
@@ -33,39 +33,39 @@ Pour cette page, vous pouvez ajouter des research super facilement. Pour faire �
 
 Dans ce fichier vous allez trouver toutes research déjà présentes sur le site sous forme de liste. Pour ajouter de nouvelles research, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
 
-- date: date de publication de la research
+`- date: date de publication de la research`
 
-  title: title de la research
+  `title: title de la research`
 
-  authors: auteur de la research
+  `authors: auteur de la research`
 
-  venue-journal: "venue de la research"
+  `venue-journal: "venue de la research"`
 
-  url: lien vers la possibilité de lire la research
+  `url: lien vers la possibilité de lire la research`
 
 ## HARDWARE
 Pour cette page, vous pouvez ajouter des contributors super facilement. Pour faire ça, il vous suffit de vous rentre dans le dossier "_data" et dans contributors.yml.
 
 Dans ce fichier vous allez trouver tous les contributors déjà présents sur le site sous forme de liste. Pour ajouter de nouveau contributor, il vous suffit de créer un nouvel item de cette liste en suivant la nomenclature suivante :
 
-- title : baby Keycube
+`- title : baby Keycube`
 
-  description : 
+  `description : `
 
-  key-features : 
+  `key-features : `
 
-  git-link : link vers le github
+  `git-link : link vers le github`
 
-  image : "lien vers une image correspondant au projet"
+  `image : "lien vers une image correspondant au projet"`
 
 ## SOFTWARE
 
-- title : 
+`- title : `
 
-  description :
+  `description :`
 
-  key-features : 
+  `key-features : `
 
-  link : link vers le github
+  `link : link vers le github`
 
-  image : "lien vers une image correspondant au projet"
+  `image : "lien vers une image correspondant au projet"`
