@@ -100,3 +100,6 @@ In this file, you'll find a list of hardware projects. To add a new project, use
   image: 'link to an image corresponding to the project'
 ```
 
+## Flux RSS
+
+### Gem minima
