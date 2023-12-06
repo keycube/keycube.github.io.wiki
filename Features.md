@@ -4,7 +4,7 @@
 
 1. Ensure Jekyll is installed. If not, follow this [tutorial](https://jekyllrb.com/docs/).
 
-2. Clone this repository.
+2. Clone this [repository](https://github.com/keycube/keycube.github.io.git).
 
 3. Ensure you have the necessary rights to modify the repository.
 
