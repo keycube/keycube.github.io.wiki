@@ -6,7 +6,7 @@ The KeyCube is not just a keyboard; it's a transformative device that takes the 
 
 ### Objectives
 
-The KeyCube is designed to:
+The Keycube is designed to:
 
 - **Facilitate Movement:** Encouraging users to move around while typing, making it ideal for text input in spatial computing environments.
 - **Promote Active Lifestyles:** Providing a tool for those who wish to maintain an active lifestyle.
