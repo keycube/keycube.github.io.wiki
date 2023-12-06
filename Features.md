@@ -102,4 +102,4 @@ In this file, you'll find a list of hardware projects. To add a new project, use
 
 ## Flux RSS
 
-### Gem minima
+### Gem Minima
