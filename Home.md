@@ -1,4 +1,4 @@
-# Welcome to the KeyCube Project Wiki
+Welcome to the KeyCube Project Wiki
 
 ## About KeyCube
 
