@@ -32,7 +32,7 @@ Each post has
 * Body text
 * Image - _OPTIONAL_  
 
-Note for dev : to add a new article, create a .markown file in _posts folder, named AAAA-MM-DD-title-of-the-article
+Note for dev : to add a new article, create a .markown file in _posts folder, named AAAA-MM-DD-title-of-the-article. Content of the article is editable in markdown. Titles inside an article have to be h4 (####)
 
 ### Research
 > Features of the keycube are informed by practical experiments, in-depth studies, and a body of published research.
