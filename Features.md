@@ -1,6 +1,7 @@
-# KeyCube Website
+# KeyCube Website - 
+ How to Modify?
 
-## How to Modify?
+## Prerequisites
 
 1. Ensure Jekyll is installed. If not, follow this [tutorial](https://jekyllrb.com/docs/).
 
@@ -10,7 +11,7 @@
 
 4. Follow the instructions below.
 
-# All Pages
+# All Pages working
 
 All pages on the site have been automated. Easily add elements or information without diving into the code by following the information below.
 
