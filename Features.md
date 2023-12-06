@@ -1,5 +1,4 @@
-# KeyCube Website - 
- How to Modify?
+# KeyCube Website - How to modify?
 
 ## Prerequisites
 
