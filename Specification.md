@@ -64,7 +64,6 @@ Each hardware has
 * Key features (150 characters max)
 * Image
 * Hyperlink  
-t
 
 ## Footer
 Logo k3, hyperlinks to GitHub and Discord
