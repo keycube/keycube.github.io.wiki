@@ -1,15 +1,17 @@
 # Keycube Website
 
-## Who create this website ?
+## Who create this website ?  
 
-## In what context ?
+Damien Brun, the creator of Keycube, wants to share his concept with as many people as possible, inspire the curious to discover the project, and build a community around Keycube. This community can be a driving force for new innovative ideas to develop the Keycube concept and turn it into a collaborative invention.
 
-## How ?
+As a permanent professor at the Université du Québec à Chicoutimi, he presented his goals to his students and expressed his desire to promote Keycube through the website. This is how Nina Grignola and Lucie Augier joined the Keycube adventure.
 
-## During how many time ?
+Nina and Lucie are two aspiring creative engineers, in their final year of IMAC (Image, Multimedia, Audiovisual, Communication) training at the ESIEE Paris engineering school, and on an international exchange in Chicoutimi for the fall semester 2023. Both interested in design and web development, they seized the opportunity to continue developing their skills by participating in this original and innovative project.
+
+Between October and December 2023, starting from scratch, they designed the graphic identity of Keycube, from the logo to the colors, typography, and finally, they prototyped and coded the website using the static site generator, Jekyll.
 
 
-# How modify this website ?
+# How to modify this website ?
 
 ## Prerequisites
 
