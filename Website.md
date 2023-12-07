@@ -112,7 +112,3 @@ In this file, you'll find a list of hardware projects. To add a new project, use
   git-link: 'link to the GitHub repository'
   image: 'link to an image corresponding to the project'
 ```
-
-# Flux RSS
-
-## Gem Minima
