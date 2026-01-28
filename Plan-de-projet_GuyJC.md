@@ -67,14 +67,14 @@ Phase 5 – Validation et finalisation - Tests avec différents ensembles de don
 
 | Période | Dates | Phase | Activités prévues | Livrables / Points de suivi |
 |--------|-------|-------|------------------|-----------------------------|
-| Semaine 1 | 26 janv. – 1 fév. 2026 | Démarrage | Prise de connaissance du projet et des attentes du superviseur<br>Lecture et compréhension des données expérimentales<br>Installation et configuration de l’environnement Three.js et test « Hello World » | Plan de projet validé<br>Rencontre de suivi du jeudi |
-| Semaines 2–3 | 2 fév. – 15 fév. 2026 | Analyse | Analyse détaillée des données fournies<br>Identification des préférences doigt–touche<br>Définition des règles de visualisation | Synthèse d’analyse des données<br>Validation des choix de visualisation |
-| Semaines 4–5 | 16 fév. – 1 mars 2026 | Conception | Conception de l’architecture de l’application<br>Définition des modules (données, rendu 3D, interactions)<br>Maquettage du clavier cubique | Architecture logicielle validée |
-| Semaines 6–7 | 2 mars – 15 mars 2026 | Modélisation 3D | Création de la scène Three.js<br>Modélisation du clavier cubique et des touches<br>Organisation spatiale et tests visuels | Prototype 3D fonctionnel |
-| Semaines 8–9 | 16 mars – 29 mars 2026 | Intégration des données | Liaison des données expérimentales au modèle 3D<br>Implémentation des codes couleur et indicateurs visuels | Visualisation dynamique des données |
-| Semaines 10–11 | 30 mars – 12 avril 2026 | Interactions | Ajout des interactions utilisateur (rotation, zoom, survol, sélection)<br>Optimisation de l’expérience utilisateur | Version interactive complète |
-| Semaines 12–13 | 13 avril – 26 avril 2026 | Validation | Tests avec différents jeux de données<br>Ajustements visuels et techniques<br>Amélioration de la réutilisabilité | Version stabilisée de l’application |
-| Semaine 14 | 27 avril – 30 avril 2026 | Finalisation | Nettoyage du code<br>Documentation du projet<br>Préparation du rapport final | Application finale prête |
+| Semaine 1 | 26 janv. – 1 fév. 2026 | Phase1-Démarrage | Prise de connaissance du projet et des attentes du superviseur<br>Lecture et compréhension des données expérimentales<br>Installation et configuration de l’environnement Three.js et test « Hello World » | Plan de projet validé<br>Rencontre de suivi du jeudi |
+| Semaines 2–3 | 2 fév. – 15 fév. 2026 | Phase2-Analyse | Analyse détaillée des données fournies<br>Identification des préférences doigt–touche<br>Définition des règles de visualisation | Synthèse d’analyse des données<br>Validation des choix de visualisation |
+| Semaines 4–5 | 16 fév. – 1 mars 2026 | Phase3-Conception | Conception de l’architecture de l’application<br>Définition des modules (données, rendu 3D, interactions)<br>Maquettage du clavier cubique | Architecture logicielle validée |
+| Semaines 6–7 | 2 mars – 15 mars 2026 | Phase3-Modélisation 3D | Création de la scène Three.js<br>Modélisation du clavier cubique et des touches<br>Organisation spatiale et tests visuels | Prototype 3D fonctionnel |
+| Semaines 8–9 | 16 mars – 29 mars 2026 | Phase4-Intégration des données | Liaison des données expérimentales au modèle 3D<br>Implémentation des codes couleur et indicateurs visuels | Visualisation dynamique des données |
+| Semaines 10–11 | 30 mars – 12 avril 2026 | Phase4-Interactions | Ajout des interactions utilisateur (rotation, zoom, survol, sélection)<br>Optimisation de l’expérience utilisateur | Version interactive complète |
+| Semaines 12–13 | 13 avril – 26 avril 2026 | Phase5-Validation | Tests avec différents jeux de données<br>Ajustements visuels et techniques<br>Amélioration de la réutilisabilité | Version stabilisée de l’application |
+| Semaine 14 | 27 avril – 30 avril 2026 | Phase5-Finalisation | Nettoyage du code<br>Documentation du projet<br>Préparation du rapport final | Application finale prête |
 | 30 avril 2026 | 30 avril 2026 | Clôture | Dépôt final du projet et du rapport | Projet terminé |
 
 
