@@ -15,13 +15,13 @@ Les travaux s’inscrivent dans un contexte de recherche appliquée, où l’obj
 
 ### Environnement technique
 
-Langage : JavaScript
+**Langage : **JavaScript
 
-Librairie 3D : Three.js
+**Librairie 3D :** Three.js
 
-Environnement de développement : navigateur web moderne
+**Environnement de développement :** navigateur web moderne
 
-Gestion du code et de la documentation : GitHub (dépôt du professeur, Wiki inclus)
+**Gestion du code et de la documentation : **GitHub (dépôt du professeur, Wiki inclus)
 
 ## 3. Problématique
 
@@ -53,15 +53,15 @@ Développer une application web interactive permettant de visualiser un clavier 
 
 Le projet sera réalisé de manière itérative, avec des rencontres de suivi hebdomadaires chaque jeudi avec le superviseur.
 
-Phase 1 – Démarrage et prise en main (début de session) - Lecture et compréhension des données fournies - Analyse des besoins fonctionnels - Revue des concepts essentiels de Three.js
+**Phase 1 –** Démarrage et prise en main (début de session) - Lecture et compréhension des données fournies - Analyse des besoins fonctionnels - Revue des concepts essentiels de Three.js
 
-Phase 2 – Analyse et préparation des données - Structuration des données pour l’intégration dans l’application - Identification des métriques pertinentes à visualiser - Définition des règles de correspondance données ↔ visualisation
+**Phase 2 –** Analyse et préparation des données - Structuration des données pour l’intégration dans l’application - Identification des métriques pertinentes à visualiser - Définition des règles de correspondance données ↔ visualisation
 
-Phase 3 – Modélisation 3D du clavier cubique - Création de la scène 3D - Modélisation des touches et du cube - Organisation spatiale cohérente du clavier
+**Phase 3 –** Modélisation 3D du clavier cubique - Création de la scène 3D - Modélisation des touches et du cube - Organisation spatiale cohérente du clavier
 
-Phase 4 – Intégration des données et interactions - Liaison des données expérimentales au modèle 3D - Implémentation des mécanismes visuels (codes couleur, intensité, etc.) - Ajout des interactions utilisateur
+**Phase 4 –** Intégration des données et interactions - Liaison des données expérimentales au modèle 3D - Implémentation des mécanismes visuels (codes couleur, intensité, etc.) - Ajout des interactions utilisateur
 
-Phase 5 – Validation et finalisation - Tests avec différents ensembles de données - Ajustements visuels et techniques - Nettoyage du code et documentation - Préparation du rapport final
+**Phase 5 –** Validation et finalisation - Tests avec différents ensembles de données - Ajustements visuels et techniques - Nettoyage du code et documentation - Préparation du rapport final
 
 ## 6. Échéancier prévisionnel
 
@@ -89,5 +89,7 @@ Phase 5 – Validation et finalisation - Tests avec différents ensembles de don
 - Une architecture réutilisable pour d’autres jeux de données
 
 - Une documentation claire du projet et de la démarche
+
+- Intégration de l'application dans le site web officiel du projet
 
 - Un rapport final conforme aux exigences du DIM
