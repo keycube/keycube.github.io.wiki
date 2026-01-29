@@ -3,20 +3,19 @@
 
 Dans l’espace de l’organisation (et non dans un compte personnel) :
 
-Créer un nouveau repository nommé .github
-
-Le définir en public (condition obligatoire pour l’affichage)
-
-Initialiser le dépôt avec un README (optionnel mais pratique)
+- Créer un nouveau repository nommé .github
+- Le définir en public (condition obligatoire pour l’affichage)
+- Initialiser le dépôt avec un README (optionnel mais pratique)
 
 ### 2. Créer le README d’organisation
 
 Dans le dépôt .github, créer l’arborescence suivante :
 
+```
 .github/
 └── profile/
     └── README.md
-
+```
 
 Le fichier README.md placé dans le dossier profile est automatiquement reconnu par GitHub comme README d’organisation.
 
