@@ -9,7 +9,7 @@ Dans l’espace de l’organisation (et non dans un compte personnel) :
 
 ### 2. Créer le README d’organisation
 
-Dans le dépôt .github, créer l’arborescence suivante :
+Dans le dépôt `.github`, créer l’arborescence suivante :
 
 ```
 .github/
