@@ -1,5 +1,4 @@
-# Reading Sheet  
-**Article:** *Design and Evaluation of a Versatile Text Input Device for Virtual and Immersive Workspaces*
+ # **Article:** *Design and Evaluation of a Versatile Text Input Device for Virtual and Immersive Workspaces*
 
 ---
 
