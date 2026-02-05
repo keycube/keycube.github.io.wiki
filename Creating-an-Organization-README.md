@@ -9,7 +9,7 @@
 
 ### 2. Create the organization README
 
-* Inside the .github repository, create the following structure:
+* Inside the `.github` repository, create the following structure:
 
 ```
 .github/
