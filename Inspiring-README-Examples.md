@@ -4,13 +4,13 @@
 
 This repository gathers a curated selection of well-designed GitHub organization profile READMEs.
 
-****Strengths
+**Strengths**
 
 * Specifically focused on organization READMEs (not only project READMEs).
 * Shows different ways to present a mission, projects, and a community.
 * Very useful as a source of inspiration for structure and content.
 
-****Limitations
+**Limitations**
 
 * It is not an organization README itself, but a list of external examples.
 * Requires exploring multiple links to analyze best practices.
@@ -21,13 +21,13 @@ This repository gathers a curated selection of well-designed GitHub organization
 
 This repository collects many examples of well-structured open-source READMEs used by popular projects.
 
-****Strengths
+**Strengths**
 
 * Very rich in concrete and proven examples.
 * Clearly shows the expected sections (overview, installation, usage, contribution).
 * Good support for reflecting on the level of detail and content clarity.
 
-****Limitations
+**Limitations**
 
 * Mainly focused on project READMEs, not specifically on organizations.
 * Requires adaptation for an organization README (global vision rather than technical focus).
@@ -38,13 +38,13 @@ This repository collects many examples of well-structured open-source READMEs us
 
 The Quarto Extensions organization provides a profile README that presents the collective and its projects.
 
-****Strengths
+**Strengths**
 
 * Clearly presents the organization as a set of related projects.
 * Good readability and navigation toward main repositories.
 * Simple and consistent approach for an open-source organization.
 
-****Limitations
+**Limitations**
 
 * Relatively concise content.
 * Limited information about governance or contribution guidelines.
