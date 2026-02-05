@@ -1,4 +1,4 @@
-## 1) fabrecostudio / awesome-github-organization-profile-readme
+## 1) fabrecostudio / awesome-github-organization-profile-README
 
 ### Type: reference repository (collection of examples)
 
