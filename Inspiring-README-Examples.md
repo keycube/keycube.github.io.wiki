@@ -49,7 +49,7 @@ The Quarto Extensions organization provides a profile README that presents the c
 * Relatively concise content.
 * Limited information about governance or contribution guidelines.
 
-****Summary: Key takeaways
+**Summary: Key takeaways**
 
 * A good open-source organization README generally includes:
 * A clear presentation of the organization (mission and objectives).
