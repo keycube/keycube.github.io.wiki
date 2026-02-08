@@ -21,7 +21,9 @@ After that theu had to follow a minimal set of different positions to try and ha
 ### Results ;
 Preferred holding position while in use
 1.   Diagonal position
+
 2.   Front position
+
 With two hands to use more fingers, forearms slightly bent and the touch screen facing down. Placing the little fingers under the bottom face or by increasing the pressing of the hand palms against the lateral edges of the device were adopted like two strategies to prevent the device from falling (only with the diagonal position).
 
 ## Study 2 : Finger-to-key preference and reachability
