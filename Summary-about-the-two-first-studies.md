@@ -1,8 +1,9 @@
 # Reading sheet
 # Design and evaluation of a versatile text input device for virtual and immersive workspaces
 ## Study 1 : Preferred holding position while in use
-1.    To identify the most appropriate way to hold a cubic-shaped device while being used in the context of text entry, in order to design the cubic layout.
-2.    To receive qualitative feedback from keycube implementation.
+1. To identify the most appropriate way to hold a cubic-shaped device while being used in the context of text entry, in order to design the cubic layout.
+
+2. To receive qualitative feedback from keycube implementation.
 
 ### Participants and materials : 
 *       31 participants (15 women and 16 men) 
