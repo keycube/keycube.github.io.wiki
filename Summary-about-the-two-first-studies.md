@@ -46,14 +46,18 @@ For the second part of the experiment, the instructor said an alphanumeric code 
  
 ### Results :
 #### Finger-to-key preferences
-Dominant Fingers: Thumbs are the most versatile, covering the largest area of the cube (including the central red face and internal white/green faces).
-Least Used Fingers: Little fingers were preferred for only one specific key each.
-Agreement Score: Researchers used a "confidence score" (0.14 to 1.0) to measure how much participants agreed on which finger to use for a specific key. Most keys had a clear favorite, though three keys (b1, b4, b11) showed a split preference between two fingers.
+**Dominant Fingers:** Thumbs are the most versatile, covering the largest area of the cube (including the central red face and internal white/green faces).
+
+**Least Used Fingers:** Little fingers were preferred for only one specific key each.
+
+**Agreement Score:** Researchers used a "confidence score" (0.14 to 1.0) to measure how much participants agreed on which finger to use for a specific key. Most keys had a clear favorite, though three keys (b1, b4, b11) showed a split preference between two fingers.
 
 #### Reachability and Effort
-Scoring System: Keys were rated from 0 (unreachable) to 3 (easily reachable).
-Easiest Areas: The most accessible keys are those located near the fingertips, particularly around the middle fingers, which can be supported by the index and ring fingers.
-Difficult Areas: Keys located near the edges in contact with the palms are the hardest to reach.
+**Scoring System:** Keys were rated from 0 (unreachable) to 3 (easily reachable).
+
+**Easiest Areas:** The most accessible keys are those located near the fingertips, particularly around the middle fingers, which can be supported by the index and ring fingers.
+
+**Difficult Areas:** Keys located near the edges in contact with the palms are the hardest to reach.
 
 #### Reachability vs. Preference:
 Some areas (like the top surface) have low "total" scores because only one finger (the thumb) can reach them, even though that finger reaches them easily.
