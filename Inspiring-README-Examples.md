@@ -38,6 +38,8 @@ This repository collects many examples of well-structured open-source READMEs us
 
 ## 3) quarto-ext (GitHub organization)
 
+https://github.com/quarto-ext/.github
+
 ### Type: open-source organization with an organization profile README
 
 The Quarto Extensions organization provides a profile README that presents the collective and its projects.
