@@ -1,5 +1,7 @@
 ## 1) fabrecostudio / awesome-github-organization-profile-README
 
+https://github.com/fabrecostudio/awesome-github-organization-profile-readme
+
 ### Type: reference repository (collection of examples)
 
 This repository gathers a curated selection of well-designed GitHub organization profile READMEs.
