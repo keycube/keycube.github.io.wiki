@@ -19,6 +19,8 @@ This repository gathers a curated selection of well-designed GitHub organization
 
 ## 2) matiassingers / awesome-readme
 
+https://github.com/matiassingers/awesome-readme
+
 ### Type: reference repository (README best practices)
 
 This repository collects many examples of well-structured open-source READMEs used by popular projects.
