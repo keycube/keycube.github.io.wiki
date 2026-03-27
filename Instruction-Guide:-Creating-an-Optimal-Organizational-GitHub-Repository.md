@@ -221,7 +221,7 @@ A repository cannot be considered compliant unless:
 
 * GitHub topics are configured
 
-###** Conclusion**
+### Conclusion
 
 An organizational GitHub repository must be:
 
