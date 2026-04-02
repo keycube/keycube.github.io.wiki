@@ -4,8 +4,6 @@
 This document defines the standard model to follow when creating any GitHub repository within an organization.
 It serves as a reference to ensure consistency, quality, security, and professionalism.
 
-**Important:**
-Although this document is written in French, the content of the GitHub repository must be written in English (README, Wiki, documentation, templates, public messages, etc.) in order to:
 
 * Reach the largest possible audience
 
