@@ -15,7 +15,7 @@ The naming convention should follow a standardized structure that allows quick i
 
 Recommended format:
 
-project-type-function
+`project-type-function`
 
 Examples:
 
@@ -45,7 +45,7 @@ Maintain consistency across all repositories in the organization
 
 Project type
 
-Indicates the technical nature of the repository.
+Indicates the technical `nature` of the repository.
 
 Examples:
 
