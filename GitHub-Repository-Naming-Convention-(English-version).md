@@ -93,10 +93,10 @@ infra-kubernetes-config
 
 This structure enables:
 
-* quick repository identification**
+* quick repository identification
 
-* better project organization**
+* better project organization
 
-* easier GitHub searchability**
+* easier GitHub searchability
 
-* organization-wide standardization**
+* organization-wide standardization
