@@ -35,7 +35,7 @@ Mandatory steps:
 
 * Create the repository directly in the GitHub organization (not on a personal account).
 
-* Choose a clear, short, and explicit name. (Define a naming convention for repositories — for example: project-type-purpose such as api-auth-service or data-pipeline-analytics. This ensures consistency and makes repositories easier to find.)
+* Choose a clear, short, and explicit name. (Define a naming convention for repositories, for example: project-type-purpose such as api-auth-service or data-pipeline-analytics. This ensures consistency and makes repositories easier to find.)
 
 * Provide a professional `description` in English.
 
@@ -53,31 +53,31 @@ Mandatory steps:
 
 The repository must contain at minimum:
 
-* README.md
+* `README.md`
 
-* LICENSE
+* `LICENSE`
 
-* .gitignore
+* `.gitignore`
 
-* CONTRIBUTING.md
+* `CONTRIBUTING.md`
 
-* CODE_OF_CONDUCT.md
+* `CODE_OF_CONDUCT.md`
 
 * SECURITY.md
 
-* CHANGELOG.md
+* `CHANGELOG.md`
 
-* docs/ folder (additional documentation if necessary)
+* `docs`/ folder (additional documentation if necessary)
 
-* .github/ folder (templates and CI/CD workflows)
+* `.github`/ folder (templates and CI/CD workflows)
 
-* src/ folder (source code)
+* `src`/ folder (source code)
 
-* tests/ folder (automated tests if applicable)
+* `tests`/ folder (automated tests if applicable)
 
 ### **5. README (Central Document)**
 
-The README is the main element of the repository.
+The `README` is the main element of the repository.
 It must be complete, structured, and written in English.
 
 * Mandatory README Content
@@ -112,7 +112,7 @@ A LICENSE file must be present at the root of the repository.
 
 Common licenses:
 
-* MIT (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
+*` MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
 
 * Apache 2.0 (A permissive license similar to MIT but including explicit patent protection clauses for contributors and users.)
 
