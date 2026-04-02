@@ -2,7 +2,7 @@
 ### **1. Document Objective**
 
 This document defines the standard model to follow when creating any GitHub repository within an organization.
-It serves as a reference to ensure consistency, quality, security, and professionalism.
+It serves as a reference to ensure consistency, `quality`, `security`, and `professionalism`.
 
 
 * Reach the largest possible audience
@@ -21,7 +21,7 @@ An organizational repository must be:
 
 * Fully documented
 
-* Written in English to maximize reach
+* Written in `English` to maximize reach
 
 * Maintainable in the long term
 
@@ -37,7 +37,7 @@ Mandatory steps:
 
 * Choose a clear, short, and explicit name. (Define a naming convention for repositories — for example: project-type-purpose such as api-auth-service or data-pipeline-analytics. This ensures consistency and makes repositories easier to find.)
 
-* Provide a professional description in English.
+* Provide a professional `description` in English.
 
 * Define visibility (Public recommended if open-source).
 
