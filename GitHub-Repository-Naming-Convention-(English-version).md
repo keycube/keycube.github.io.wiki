@@ -1,4 +1,3 @@
-## **GitHub Repository Naming Convention (English version)**
 
 ### **Objective:**
 Define a clear and consistent method for naming `GitHub` repositories in order to improve project understanding, discoverability, and maintainability within an organization.
@@ -49,8 +48,8 @@ Maintain consistency across all repositories in the organization
 
 Examples:
 
-*` api`
-*` web`
+* ` api`
+* ` web`
 * `service`
 * `library`
 * `cli`
