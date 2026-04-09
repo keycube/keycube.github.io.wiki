@@ -1,4 +1,4 @@
-## **Instruction Guide: Creating an Optimal Organizational GitHub Repository**
+
 ### **1. Document Objective**
 
 This document defines the standard model to follow when creating any GitHub repository within an organization.
