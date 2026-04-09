@@ -75,7 +75,7 @@ The repository must contain at minimum:
 
 * `tests`/ folder (automated tests if applicable)
 
-### **5. README (Central Document)**
+### **5. `README `(Central Document)**
 
 The `README` is the main element of the repository.
 It must be complete, structured, and written in English.
@@ -96,15 +96,15 @@ It must be complete, structured, and written in English.
 
 * Description of the project structure
 
-* Contribution section (link to CONTRIBUTING.md)
+* Contribution section (link to `CONTRIBUTING.md`)
 
-* Security section (link to SECURITY.md)
+* Security section (link to `SECURITY.md`)
 
 * Explicit license mention
 
 * Credits section (maintainers and contributors)
 
-The README must allow an external person to understand, install, and use the project without additional explanation.
+The `README` must allow an external person to understand, install, and use the project without additional explanation.
 
 ### **6. License**
 
@@ -112,9 +112,9 @@ A LICENSE file must be present at the root of the repository.
 
 Common licenses:
 
-*` MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
+* ` MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
 
-* `Apache 2.0` (A permissive license similar to MIT but including explicit patent protection clauses for contributors and users.)
+* `Apache 2.0` (A permissive license similar to `MIT` but including explicit patent protection clauses for contributors and users.)
 
 * `GPL` (copyleft) (A strong copyleft license requiring derivative works to also be distributed under the same GPL license.)
 
