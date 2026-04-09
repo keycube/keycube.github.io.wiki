@@ -112,7 +112,7 @@ A LICENSE file must be present at the root of the repository.
 
 Common licenses:
 
-* ` MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
+* `MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
 
 * `Apache 2.0` (A permissive license similar to `MIT` but including explicit patent protection clauses for contributors and users.)
 
