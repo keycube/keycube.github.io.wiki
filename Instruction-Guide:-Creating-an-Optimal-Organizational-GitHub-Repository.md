@@ -29,7 +29,7 @@ An organizational repository must be:
 
 * Understandable without external context
 
-### **3. Creating the Repository on GitHub**
+### **3. Creating the Repository on` GitHub`**
 
 Mandatory steps:
 
@@ -41,9 +41,9 @@ Mandatory steps:
 
 * Define visibility (Public recommended if open-source).
 
-* Initialize with a README.
+* Initialize with a `README`.
 
-* Add a .gitignore file adapted to the technology used.
+* Add a `.gitignore` file adapted to the technology used.
 
 * Add an appropriate license.
 
@@ -63,7 +63,7 @@ The repository must contain at minimum:
 
 * `CODE_OF_CONDUCT.md`
 
-* SECURITY.md
+* `SECURITY.md`
 
 * `CHANGELOG.md`
 
@@ -80,7 +80,7 @@ The repository must contain at minimum:
 The `README` is the main element of the repository.
 It must be complete, structured, and written in English.
 
-* Mandatory README Content
+* Mandatory `README` Content
 
 * Project name and short description
 
@@ -114,11 +114,11 @@ Common licenses:
 
 *` MIT` (A simple and highly permissive license allowing reuse, modification, and distribution with minimal restrictions.)
 
-* Apache 2.0 (A permissive license similar to MIT but including explicit patent protection clauses for contributors and users.)
+* `Apache 2.0` (A permissive license similar to MIT but including explicit patent protection clauses for contributors and users.)
 
-* GPL (copyleft) (A strong copyleft license requiring derivative works to also be distributed under the same GPL license.)
+* `GPL` (copyleft) (A strong copyleft license requiring derivative works to also be distributed under the same GPL license.)
 
-The license must also be mentioned in the README.
+The license must also be mentioned in the `README`.
 
 **Important rule:**
 A public repository without an explicit license creates legal ambiguity.
@@ -127,7 +127,7 @@ A public repository without an explicit license creates legal ambiguity.
 
 The repository must include:
 
-* A CONTRIBUTING.md file describing the contribution process
+* A `CONTRIBUTING.md` file describing the contribution process
 
 * Issue templates (bug report, feature request)
 
@@ -149,15 +149,15 @@ Mandatory rules:
 
 * No secrets or API keys in the repository
 
-* No .env file versioned
+* No `.env `file versioned
 
 * Use GitHub Secrets for workflows
 
-* Presence of a SECURITY.md file describing the vulnerability reporting process
+* Presence of a `SECURITY.md` file describing the vulnerability reporting process
 
 ### **9. Version History**
 
-The CHANGELOG.md file must:
+The `CHANGELOG.md` file must:
 
 * Follow a structured format
 
@@ -203,7 +203,7 @@ The CHANGELOG.md file must:
 
 A repository cannot be considered compliant unless:
 
-* The README is complete and written in English
+* The `README` is complete and written in English
 
 * The license is present
 
